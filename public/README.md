@@ -1,0 +1,12 @@
+# 课程要求与备选论文原文
+
+[老师的汇报要求](信息服务与用户-文献阅读汇报要求%281%29.docx) · [六篇通俗讲解](../users/wfb/备选论文/README.md) · [选题建议](../users/wfb/备选论文/选题建议.md)
+
+| 排名 | 论文 | 期刊与文章编号 | 原文入口 | 本地文件 |
+| ---: | --- | --- | --- | --- |
+| 1 | *Privacy calculus in action: Understanding service robot adoption across physical service contexts* | *International Journal of Information Management*, 90, 103091 | [出版社](https://doi.org/10.1016/j.ijinfomgt.2026.103091) · [阿尔托大学开放 PDF](https://aaltodoc.aalto.fi/server/api/core/bitstreams/4898b01d-3c35-4d34-8ad7-5ef9e201977e/content) | [正式版 · 24 页，含大学封页](Privacy%20calculus%20in%20action.pdf) |
+| 2 | *Modelling user trust in chatbots: the role of anthropomorphic cues and social responses in information services* | *Information Research*, 31(2), 129–151 | [期刊开放 PDF](https://publicera.kb.se/ir/article/download/61439/52797) · [成均馆大学题录](https://scholarx.skku.edu/item/35138f6d-23ff-4dd2-8193-7f9ecdaa1478) | [正式版 · 23 页](Modelling%20user%20trust%20in%20chatbots.pdf) |
+| 3 | *Can AI streamers’ perseverance and exceptional intelligence overcome KOLs’ viewership moat?* | *International Journal of Information Management*, 87, 103005 | [出版社](https://doi.org/10.1016/j.ijinfomgt.2025.103005) · [伯明翰大学开放 PDF](https://pure-oai.bham.ac.uk/ws/portalfiles/portal/284609260/XiongH2025Can_AAM.pdf) | [同行评审接受稿 · 38 页](Can%20AI%20streamers%20overcome%20KOLs%20viewership%20moat.pdf) |
+| 4 | *Can artificial intelligence debunk health misinformation more effectively than humans? A three-dimensional persuasion analysis* | *Journal of the Association for Information Science and Technology*, 77(4), 563–579 | [出版社](https://doi.org/10.1002/asi.70049) | [期刊排版全文 · 17 页](Can%20AI%20debunk%20health%20misinformation.pdf) |
+| 5 | *Human–machine collaboration and algorithmic decision-making: The role of organizational incentives and AI capabilities* | *Information & Management*, 63(6), 104384 | [出版社](https://doi.org/10.1016/j.im.2026.104384) · [OpenAlex 馆藏](https://openalex.org/W7163009836) | [正式版 PDF · 22 页](Human-machine%20collaboration%20and%20algorithmic%20decision-making.pdf) |
+| 6 | *Knowledge workers’ trust and reception of generative AI’s advice in complex tasks* | *International Journal of Information Management*, 88, 103031 | [出版社](https://doi.org/10.1016/j.ijinfomgt.2026.103031) · [麦考瑞大学开放 PDF](https://research-management.mq.edu.au/ws/portalfiles/portal/490605795/1-s2.0-S0268401226000034-main.pdf) | [正式版 · 19 页](Knowledge%20Workers%20Trust%20and%20Reception.pdf) |
